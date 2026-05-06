@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Jurusan SMK</title>
+  <link rel="stylesheet" href="web.css">
+</head>
+<body>
+
+<div class="header">
+  <div class="title">
+<div style="display:flex; align-items:center; gap:0.75rem;">
+  <img src="logo.jpg" style="width:42px; height:42px; object-fit:contain;">
+  <h1>Explore Jurusan SMK <span>Merdeka Bandung</span></h1>
+</div>
+    <nav>
+      <a onclick="tampilHalaman('home')">Home</a>
+      <a onclick="tampilHalaman('tm')">Jurusan</a>
+      <button id="btnDark">🌙</button>
+    </nav>
+  </div>
+</div>
+
+<div class="layout">
+  <div class="sidebar">
+    <div class="sidebar-box">
+      <p>Menu</p>
+      <ul id="sidebarList"></ul>
+    </div>
+  </div>
+
+  <div class="konten">
+    <div class="page aktif" id="page-home">
+      <div class="hero">
+        <div class="hero-judul">
+          <h2>Selamat Datang</h2>
+        </div>
+        <p>Kenali jurusan-jurusan di SMK Merdeka Bandung dan temukan yang cocok untukmu!</p>
+        <button class="btn" onclick="tampilHalaman('tm')">Lihat Jurusan</button>
+      </div>
+      <div class="grid" id="gridJurusan"></div>
+    </div>
+    <div id="detailArea"></div>
+  </div>
+</div>
+
+<footer>
+  <p>2026 Explore Jurusan SMK Merdeka Bandung</p>
+</footer>
+
+<script src="web.js"></script>
+</body>
+</html>
